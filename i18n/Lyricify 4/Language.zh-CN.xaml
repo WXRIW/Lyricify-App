@@ -1652,7 +1652,7 @@
     <system:String x:Key="String.Dialog.Store.Title.FreePromotion">更多功能可以被解锁!</system:String>
     <system:String x:Key="String.Dialog.Store.Explore">我们邀请您在 Microsoft Store 探索 Lyricify，以获得更佳的体验。您的支持将极大地推动我们对其进行持续改进和发展。</system:String>
     <system:String x:Key="String.Dialog.Store.Purchase">我们鼓励您考虑在 Microsoft Store 购买 Lyricify。您的支持将帮助我们持续提升您的使用体验，并继续开发新功能。</system:String>
-    <system:String x:Key="String.Dialog.Store.StoreExclusiveExplanation">在 Microsoft Store 购买后，你可以解锁 Apple Music 歌词、灵动词岛及部分其它歌词界面的的自定义字体、Lyricify 加速服务器、自定义欢迎消息等诸多功能。</system:String>
+    <system:String x:Key="String.Dialog.Store.StoreExclusiveExplanation">在 Microsoft Store 购买后，你可以解锁 Apple Music 歌词、灵动词岛及部分其它歌词界面的自定义字体、Lyricify 加速服务器、自定义欢迎消息等诸多功能。</system:String>
     <system:String x:Key="String.Dialog.Store.Button.GoToStore">前往 Microsoft Store</system:String>
     <system:String x:Key="String.Dialog.Store.Button.Close">关闭</system:String>
     <system:String x:Key="String.Dialog.Store.Donator">已经是打赏用户?</system:String>

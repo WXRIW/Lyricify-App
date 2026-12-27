@@ -47,7 +47,7 @@
     <system:String x:Key="String.MainWindow.UserWidget.MediaSession">Media Session</system:String>
     <system:String x:Key="String.MainWindow.UserWidget.MediaSession.Connected">已連線</system:String>
     <system:String x:Key="String.MainWindow.UserWidget.MediaSession.Disconnected">未連線</system:String>
-    <system:String x:Key="String.MainWindow.UserWidget.MediaSession.Disconnected.ToolTip" xml:space="preserve">1. Media Session 僅在您使用 Spotify 桌上出版 (含 Store 版) 播放時可用，其他情況 (如使用網頁版、行動版等) 下不可用！&#x000A;2. 只有 Lyricify 取得到了目前播放資訊，才會嘗試連線 Media Session！</system:String>
+    <system:String x:Key="String.MainWindow.UserWidget.MediaSession.Disconnected.ToolTip" xml:space="preserve">1. Media Session 僅在您使用 Spotify 桌面版 (含 Store 版) 播放時可用，其他情況 (如使用網頁版、行動版等) 下不可用！&#x000A;2. 只有 Lyricify 取得目前播放資訊，才會嘗試連線 Media Session！</system:String>
 
     <system:String x:Key="String.MainWindow.PinnedArea.Notice">釘選專案以快速訪問</system:String>
 

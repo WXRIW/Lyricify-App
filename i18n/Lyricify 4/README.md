@@ -9,7 +9,7 @@ You can make contributions to Lyricify by translating it into your languages.
 | French (Français) | fr-FR | 3 | [@R-953](https://github.com/R-953), AI Translation |
 | Japanese (日本語) | ja-JP | 4 | [@BPTPW](https://github.com/BPTPW), [Clover Yan](https://github.com/clover-yan), AI Translation |
 | Swedish (Svenska) | sv-SE | 5 | AI Translation |
-| Russian (Pусский) | ru-RU | 6 | [@TSAVPYN](https://github.com/tsavpyn), AI Translation |
+| Russian (Русский) | ru-RU | 6 | [@TSAVPYN](https://github.com/tsavpyn), AI Translation |
 | Turkish (Türkçe) | tr-TR | 7 | [@WINZORT](https://github.com/mikropsoft), AI Translation |
 | Indonesian (Bahasa Indonesia) | id-ID | 8 | [@dionarya23](https://github.com/dionarya23), AI Translation |
 | Italian (Italiano) | it-IT | 9 | [@pascal-00](https://github.com/pascal-00), AI Translation |

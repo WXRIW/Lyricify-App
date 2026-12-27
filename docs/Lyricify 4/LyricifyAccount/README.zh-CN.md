@@ -3,7 +3,7 @@
 Lyricify 账户是您获取、标记、上传歌词时的必要凭证。只有当您有 Lyricify 账户，且状态正常时，才可以进行上传歌词等服务器操作。
 
 ## 注册 Lyricify 账户
-Lyricify 账户与您在 Lyricify 上登录的 Spotify 账号相关联。您首次在 Lyrcify 上登录 Spotify 账号时，Lyricify 会自动注册关联的 Lyricify 账户。  
+Lyricify 账户与您在 Lyricify 上登录的 Spotify 账号相关联。您首次在 Lyricify 上登录 Spotify 账号时，Lyricify 会自动注册关联的 Lyricify 账户。  
 在您完成 Spotify 账号授权后，若提示 `你是第 n 位 Lyricify 用户` 则说明您的 Spotify 账号已成功在 Lyricify 服务器上完成注册和关联。可正常使用。  
 若在完成 Spotify 账号授权后提示 `在 Lyricify 服务器上注册失败。服务器端的功能可能会被限制。重新登录可能会解决此问题`，这说明 Lyricify 账户注册失败，或本次关联失败。若您在之前没有使用过 Lyricify 4，或之前使用过，但没有显示 `你是第 n 位 Lyricify 用户`，则说明 Lyricify 账户注册失败。您可以尝试以下方式：  
 1. 如果您在使用代理，可关闭后再试。
